@@ -1,0 +1,1 @@
+# The-Double-Trouble-You-are-tasked-with-writing-a-function-that-doubles-each-element-in-an-array.js
